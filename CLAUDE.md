@@ -5,7 +5,11 @@
   Salvar em `capas/<nome>.jpg` e mandar no post do Instagram com `cover_url`
   (https://raw.githubusercontent.com/maitonstoree-droid/videos/main/capas/<nome>.jpg).
   Capa vai junto com o vídeo pro Igor aprovar.
-- Narração com a voz Jeff (piper, pt_BR-jeff-medium) + música animada que abaixa quando a voz fala.
-  No final: "salva esse vídeo e segue o nosso perfil" (não falar "Maiton", a voz pronuncia errado).
+- Narração em teste: por enquanto reels SEM narração, só música animada. Opções em avaliação: voz do Igor
+  gravada no celular (preferida) ou voz Jeff (piper, pt_BR-jeff-medium; não falar "Maiton", pronuncia errado).
+- Estilo em evolução: mais interativo (quiz, "comenta A ou B"), visual realista (defeitos esculpidos em relevo,
+  baseados em fotos reais que o Igor manda). Formato novo planejado: séries com etiqueta laranja
+  (MITO OU VERDADE?, COMO FUNCIONA, SEGURANÇA, ERRO DE INICIANTE), pergunta na capa, legenda palavra por
+  palavra, final puxando produto do link da bio + "marca aquele amigo que solda".
 - Chiado de solda só quando o arco está aceso. Nada de cena reaproveitada: sempre visual novo.
 - Vídeos em `reels/<nome>.mp4`.
